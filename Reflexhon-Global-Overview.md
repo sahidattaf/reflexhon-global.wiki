@@ -1,3 +1,5 @@
+
+[Reflexhon_Notion_2027.md](https://github.com/user-attachments/files/23373562/Reflexhon_Notion_2027.md)
 Welcome to the reflexhon-global wiki!
 
 📁 wiki/
